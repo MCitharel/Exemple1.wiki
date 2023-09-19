@@ -18,24 +18,21 @@ When preparing for a trip to Ireland, it's important to pack for its famously un
 
 |                             | Trinity College                            |
 | ----------------------------------- | ----------------------------------- |
-| **Dublin is the capital and largest city in Ireland.** It's not only the political and economic hub but also a cultural center with a rich history. Visitors can explore historic landmarks such as Trinity College and Dublin Castle, enjoy the vibrant nightlife, and experience the city's literary heritage | ![TrinityCollege](https://i.pinimg.com/originals/23/1a/d0/231ad05f00071294bfef89f2a0466fc7.jpg)|
-
+| **Dublin is the capital and largest city in Ireland.** Dublin, the vibrant heart of Ireland, is a city that effortlessly weaves together its rich history and dynamic present. Nestled along the banks of the River Liffey, Dublin is a place where ancient castles and cathedrals stand proudly beside modern skyscrapers and bustling pubs. It's a city that resonates with a literary heritage that gave birth to literary giants like James Joyce and W.B. Yeats, and it wears its literary legacy with pride. Visitors can stroll through cobbled streets, explore the historic Trinity College, home to the famous Book of Kells, and savor the flavors of Ireland in cozy pubs serving hearty Irish stew and creamy pints of Guinness. Dublin is a city of warmth, culture, and an unmistakable spirit, inviting travelers to immerse themselves in its unique blend of tradition and innovation.| ![TrinityCollege](https://i.pinimg.com/originals/23/1a/d0/231ad05f00071294bfef89f2a0466fc7.jpg)|
 
 ## 2. Cork
 
 | Cork                           |                          |
 | ----------------------------------- | ----------------------------------- |
-| ![Cork](https://i.redd.it/dfkkm4bulsp61.jpg) | **Cork is the second-largest city in Ireland** and is known for its picturesque waterfront, diverse food scene, and cultural attractions. It's often referred to as the "*Rebel City*" due to its history of rebellions and resistance. The English Market and Blarney Castle are popular attractions in the area. |
+| ![Cork](https://i.redd.it/dfkkm4bulsp61.jpg) | **Cork is the second-largest city in Ireland** and is known for its picturesque waterfront, diverse food scene, and cultural attractions. Cork, nestled in the picturesque southwest of Ireland, is a city that exudes charm and character at every turn. Known as the "Rebel City" due to its history of resistance against British rule, Cork is a place where history, culture, and a strong sense of identity converge. Its stunning waterfront along the River Lee, adorned with colorful houses and lively cafes, provides a captivating backdrop for exploration. Cork is a city that celebrates the arts with fervor, boasting a vibrant music scene, world-class theaters, and a thriving creative community. Visitors can wander through the historic English Market, savoring locally-sourced delicacies, or venture to the nearby Blarney Castle to kiss the famous Blarney Stone. With its warm and welcoming atmosphere, Cork is not just a city to visit; it's a city to experience, where tradition and modernity harmoniously coexist, leaving a lasting impression on all who venture there. |
 
+##3. Galway
 
-**Cork is the second-largest city in Ireland** and is known for its picturesque waterfront, diverse food scene, and cultural attractions. It's often referred to as the "*Rebel City*" due to its history of rebellions and resistance. The English Market and Blarney Castle are popular attractions in the area.
+|                         | Galway                        |
+| ----------------------------------- | ----------------------------------- |
+| Galway is ~~a lively city~~ **the best city for partying** in Ireland, known for its artistic and bohemian atmosphere. The city dances to its own beat. Renowned for its artistic flair and bohemian spirit, Galway is a place where creativity and culture thrive. Strolling through its lively streets, you'll encounter talented buskers, colorful storefronts, and a vibrant arts scene that encapsulates the city's unique energy. Galway's proximity to the breathtaking landscapes of the Wild Atlantic Way adds to its allure, making it a gateway to rugged coastlines, dramatic cliffs, and enchanting islands. The Claddagh area, steeped in Irish tradition, and the historic Spanish Arch are landmarks that tell tales of Galway's rich heritage. In Galway, every corner is an invitation to explore, every street a stage for creativity, and every visit an opportunity to immerse yourself in its captivating spirit. **Ask an Irish where to have fun, he will certainly tell you to go to Galway !** | ![KingsHead](https://xyuandbeyond.com/wp-content/uploads/2020/01/Kings-Head-Galway-1-e1578410930242.jpg) |
 
-
-## 3. Galway
-
-Galway is ~~a lively city~~ **the best city for partying** on the west coast of Ireland, known for its artistic and bohemian atmosphere. It's a gateway to the stunning landscapes of the Wild Atlantic Way and offers a vibrant music and arts scene. The Claddagh area and Spanish Arch are notable landmarks in Galway. **Ask an Irish where to have fun, he will certainly tell you to go to Galway !**
-
-# Ressources
+## Ressources
 
 [ Tourism in Ireland ](https://www.tourismireland.com/)
 
