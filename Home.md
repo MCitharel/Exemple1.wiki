@@ -26,7 +26,7 @@ When preparing for a trip to Ireland, it's important to pack for its famously un
 | ----------------------------------- | ----------------------------------- |
 | ![Cork](https://i.redd.it/dfkkm4bulsp61.jpg) | **Cork is the second-largest city in Ireland** and is known for its picturesque waterfront, diverse food scene, and cultural attractions. Cork, nestled in the picturesque southwest of Ireland, is a city that exudes charm and character at every turn. Known as the "Rebel City" due to its history of resistance against British rule, Cork is a place where history, culture, and a strong sense of identity converge. Its stunning waterfront along the River Lee, adorned with colorful houses and lively cafes, provides a captivating backdrop for exploration. Cork is a city that celebrates the arts with fervor, boasting a vibrant music scene, world-class theaters, and a thriving creative community. Visitors can wander through the historic English Market, savoring locally-sourced delicacies, or venture to the nearby Blarney Castle to kiss the famous Blarney Stone. With its warm and welcoming atmosphere, Cork is not just a city to visit; it's a city to experience, where tradition and modernity harmoniously coexist, leaving a lasting impression on all who venture there. |
 
-##3. Galway
+## 3. Galway
 
 |                         | Galway                        |
 | ----------------------------------- | ----------------------------------- |
