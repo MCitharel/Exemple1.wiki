@@ -6,11 +6,14 @@
 | ----------------------------------- | ----------------------------------- |
 | ![Alt text](https://runawaywithkay.com/wp-content/uploads/2020/07/IMG_4443-768x1024.jpg) | ![Alt text](https://m.media-amazon.com/images/I/71nTjxyThnL._AC_UF894,1000_QL80_.jpg)
 
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+
 ### What to bring to Ireland ?
 
-When preparing for a trip to Ireland, it's important to pack for its famously unpredictable weather. Bring layers of clothing, including a waterproof jacket and comfortable walking shoes, as you might experience four seasons in one day. Don't forget to bring an adapter plug for the Irish electrical outlets if you plan to charge your devices. A universal adapter is a handy choice for travelers. Additionally, if you intend to explore the stunning countryside or take long walks along the coast, pack a sturdy umbrella and a good pair of binoculars to fully appreciate the breathtaking landscapes and diverse wildlife. Lastly, don't leave without your curiosity and a sense of adventure, as Ireland's warm-hearted people and rich cultural heritage are sure to make your trip an unforgettable experience.
+> When preparing for a trip to Ireland, it's important to pack for its famously unpredictable weather. Bring layers of clothing, including a waterproof jacket and comfortable walking shoes, as you might experience four seasons in one day. Don't forget to bring an adapter plug for the Irish electrical outlets if you plan to charge your devices. A universal adapter is a handy choice for travelers. 
+> Additionally, if you intend to explore the stunning countryside or take long walks along the coast, pack a sturdy umbrella and a good pair of binoculars to fully appreciate the breathtaking landscapes and diverse wildlife. Lastly, don't leave without your curiosity and a sense of adventure, as Ireland's warm-hearted people and rich cultural heritage are sure to make your trip an unforgettable experience.
 
-> *"May your pokets be heavy and your light be light, May good luck pursue you each morning and night"* - Irish Blessing
+> > *"May your pokets be heavy and your light be light, May good luck pursue you each morning and night"* - Irish Blessing
 
 # Which city should you visit in Ireland ?
 
@@ -34,5 +37,7 @@ When preparing for a trip to Ireland, it's important to pack for its famously un
 
 ## Ressources
 
-[ Tourism in Ireland ](https://www.tourismireland.com/)
+> [ Tourism in Ireland ](https://www.tourismireland.com/), [ Best places to visit according to TripAdvisor ](https://www.tripadvisor.fr/Tourism-g186591-Ireland-Vacations.html)
+
+
 
